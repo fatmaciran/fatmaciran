@@ -1,31 +1,34 @@
-### Merhaba! 👋 Ben Fatma Ciran Akbaş
+# Merhaba, ben Fatma Ciran Akbaş 👋
 
-Bilgisayar Mühendisliği 3. sınıf öğrencisiyim ve yazılım geliştirmeye büyük bir tutkuyla bağlıyım. Akademik hayatım boyunca edindiğim bilgi ve becerileri, **analitik düşünme** ve **problem çözme** yeteneklerimle birleştirerek yenilikçi çözümler üretmeye odaklanıyorum.
+Recep Tayyip Erdoğan Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim (mezuniyet 2027). Web uygulamaları, yapay zekâ destekli sistemler ve gömülü yazılım geliştiriyorum.
 
-Öğrenmeye ve kendimi sürekli geliştirmeye hevesliyim. Özellikle **yazılım geliştirme** alanındaki zorlu projelerde yer alarak katkıda bulunmak en büyük hedefim.
+- 💼 2026 yazında **Intellium Bilişim Teknolojileri**'nde Python, FastAPI ve React ile yapay zekâ destekli sistemler geliştirdim.
+- 🔬 **TÜBİTAK 2209-A** destekli Ameliyat Malzeme Kontrol Sistemi projesinde araştırmacıyım.
+- 🎯 Bahar 2027 için bir yarıyıl sürecek zorunlu uygulamalı eğitim (ÜSİD) yeri arıyorum.
 
----
+## Öne çıkan projeler
 
-### 💻 Teknolojilerim & Araçlarım:
+| Proje | Ne yapıyor? | Teknolojiler |
+| :--- | :--- | :--- |
+| [**STM32 IoT Alarm Sistemi**](https://github.com/fatmaciran/Demedukit-ideathon-project) | Titreşimi ölçüp FFT analiziyle risk skoru hesaplıyor, sonucu LED ve buzzer ile bildiriyor (KTÜ & DEMSAY Ideathon) | STM32, Embedded C, I2C |
+| [**Smart Campus**](https://github.com/fatmaciran/smart-campus) | Kampüs içi süreçleri tek bir web uygulamasında topluyor (ekip projesi) | React, Node.js, PostgreSQL, Docker |
+| **Meyve Tazelik Sınıflandırma** | Görüntü işleme ile meyveleri tazeliklerine göre sınıflandırıyor | MATLAB, AlexNet, SVM |
 
-| Kategori | Teknolojiler |
-| :--- | :--- |
-| **Diller** | C++ • C • HTML • CSS |
-| **Veritabanı** | SQL |
-| **Versiyon Kontrol** | GitHub |
+## Teknolojiler
 
----
+**Diller:** Python · JavaScript · Java · C · Embedded C · MATLAB
 
-### 💡 İlgi Alanlarım:
+**Web ve backend:** React · Node.js · FastAPI · REST API · HTML · CSS
 
-* **Düşük Seviyeli Programlama:** C/C++ ile sistem programlamanın temelleri.
-* **Web Teknolojileri:** HTML ve CSS ile kullanıcı arayüzü tasarımı ve geliştirme.
-* **Veritabanı Yönetimi:** SQL ile veri modelleme ve sorgulama mantığı.
-* **Yazılım Kalitesi:** Test, hata ayıklama (debugging) ve dokümantasyon pratikleri.
+**Veritabanı:** PostgreSQL · MSSQL
 
----
+**Yapay zekâ:** LLM entegrasyonu · RAG · prompt engineering · AWS Bedrock
 
-### 📬 Benimle İletişime Geçin:
+**Gömülü sistemler:** STM32 · ESP32 · ESP8266
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatma-ciran-akba%C5%9F-b800932a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-[![E-posta](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fatmakbas8@gmail.com)
+**Araçlar:** Docker · Git · Postman · Swagger
+
+## İletişim
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fatma-ciran-akba%C5%9F-b800932a5/)
+[![E-posta](https://img.shields.io/badge/E--posta-1F5F7A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fatmakbas8@gmail.com)
