@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fatma-ciran-akba%C5%9F-b800932a5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:fatmakbas8@gmail.com"><img alt="E-posta" src="https://img.shields.io/badge/E--posta-C0392B?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:fatmakbas8@gmail.com"><img alt="fatmakbas8@gmail.com" src="https://img.shields.io/badge/fatmakbas8%40gmail.com-C0392B?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ## 👋 Merhaba!
@@ -16,7 +16,7 @@ Web uygulamaları, yapay zekâ destekli sistemler ve gömülü yazılım gelişt
 - 🧠 Bitirme tezimde **Türkçe büyük dil modellerini** inceliyorum.
 - 🏆 **ÜNİDES Mini Robot Yarışması**, ESP32 ile 3.'lük.
 
-> 🎯 **Bahar 2027** için bir yarıyıl sürecek zorunlu uygulamalı eğitim (ÜSİD) yeri arıyorum. [Bana yazabilirsin.](mailto:fatmakbas8@gmail.com)
+> 🎯 **Bahar 2027** için bir yarıyıl sürecek zorunlu uygulamalı eğitim (ÜSİD) yeri arıyorum. Bana yazabilirsin: [fatmakbas8@gmail.com](mailto:fatmakbas8@gmail.com)
 
 ## 🚀 Öne çıkan projelerim
 
